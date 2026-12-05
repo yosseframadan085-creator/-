@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>جوهرة الفلاح | كبدة إسكندراني – سوهاج</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">💎 جوهرة الفلاح</div>
+  <nav><a href="#menu">المنيو</a><a href="#why">ليه إحنا</a><a href="#contact">تواصل</a></nav>
+  <button class="cartbtn" id="cb">🛒 السلة (<span id="cn">0</span>)</button>
+</header>
+
+<div class="hero">
+  <div class="gem">💎</div>
+  <h1>جوهرة الفلاح</h1>
+  <p>أشهر كبدة إسكندراني ومشوي في سوهاج.. طعم أصلي، خلطة الفلاح السرّية، وتوصيل لحد باب بيتك.</p>
+  <div class="badges"><span>🔥 كبدة إسكندراني</span><span>🍖 مشوي على الفحم</span><span>🛵 توصيل</span><span>📍 سوهاج</span></div>
+  <div class="cta"><a class="btn b1" href="#menu">اطلب دلوقتي</a><a class="btn b2" href="tel:+201070119000">📞 اتصل بينا</a></div>
+</div>
+
+<section id="why">
+  <h2>ليه جوهرة الفلاح؟</h2>
+  <p class="sub">كل لقمة بتحكي حكاية طعم</p>
+  <div class="features">
+    <div class="f"><b>🥘</b><h3>خلطة الفلاح الخاصة</h3><p>توابل مظبوطة وطعم مايتنسيش.</p></div>
+    <div class="f"><b>🥖</b><h3>عيش طازة</h3><p>كل الطلبات بتيجي مع عيش ومخلل وطحينة.</p></div>
+    <div class="f"><b>🛵</b><h3>توصيل سريع</h3><p>بنوصلك سخن لحد البيت في سوهاج.</p></div>
+    <div class="f"><b>💳</b><h3>دفع مرن</h3><p>كاش، فودافون كاش، أو فيزا.</p></div>
+  </div>
+</section>
+
+<section id="menu">
+  <h2>المنيو</h2>
+  <p class="sub">اختار الصنف واضغط + لإضافته للسلة</p>
+  <div class="tabs" id="tabs"></div>
+  <div id="cats"></div>
+</section>
+
+<section id="contact">
+  <h2>تواصل معانا</h2>
+  <p class="sub">الطلب والتوصيل على الأرقام دي</p>
+  <div class="info">
+    <div><h3>📍 العنوان</h3><p>سوهاج – شارع مستشفى الهلال<br>أمام إنفينتي ماركت وبجوار خلدون</p></div>
+    <div><h3>📞 اطلب دلوقتي</h3><a href="tel:+201070119000">010 7011 9000</a><a href="tel:+201116112700">011 1611 2700</a></div>
+    <div><h3>💳 الدفع</h3><p>كاش • Vodafone Cash • Visa</p><a href="https://wa.me/201070119000" style="direction:rtl">💬 واتساب</a></div>
+  </div>
+</section>
+
+<footer>© جوهرة الفلاح – سوهاج • كل الحقوق محفوظة</footer>
+
+<div class="fab"><a class="wa" href="https://wa.me/201070119000" aria-label="واتساب">💬</a><a class="ph" href="tel:+201070119000" aria-label="اتصال">📞</a></div>
+
+<div class="drawer" id="dr"><div class="panel">
+  <button class="x" id="cx">×</button>
+  <h2>🛒 طلبك</h2>
+  <div id="ci"></div>
+  <div class="tot"><span>الإجمالي</span><span id="tt">0 ج</span></div>
+  <p class="note">رسوم التوصيل بتتحدد حسب منطقتك وبنأكدها معاك على الواتساب.</p>
+  <input id="nm" placeholder="الاسم">
+  <input id="ph" type="tel" placeholder="رقم الموبايل">
+  <textarea id="ad" rows="2" placeholder="العنوان بالتفصيل"></textarea>
+  <select id="py"><option>الدفع كاش عند الاستلام</option><option>فودافون كاش</option><option>فيزا</option></select>
+  <textarea id="no" rows="2" placeholder="ملاحظات (بدون طحينة، زيادة فلفل...)"></textarea>
+  <button class="btn b1" id="send" style="width:100%;margin-top:14px;background:#25d366;color:#fff">إرسال الطلب على واتساب</button>
+</div></div>
+<div class="toast" id="ts"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
